@@ -1,6 +1,6 @@
 # Vánoční aplikace – Adventní kalendář: Krok za krokem
 
-Tato wiki stránka popisuje vývoj aplikace Adventní kalendář pro Android. Aplikace slouží k odemykání obsahu (vánoční tipy, recepty, krátká videa) pro jednotlivé dny od 1. do 24. prosince. Obsah pro dny 1 až 23 je náhodně vybírán z předem definovaného pole, zatímco den 24 zobrazuje speciální obsah s textem „VELESELÉ VÁNOVE“ a obrázkem dárku.
+Tato wiki stránka popisuje vývoj aplikace Adventní kalendář pro Android. Aplikace slouží k odemykání obsahu (vánoční tipy, recepty, krátká videa) pro jednotlivé dny od 1. do 24. prosince. Obsah pro dny 1 až 23 je náhodně vybírán z předem definovaného pole, zatímco den 24 zobrazuje speciální obsah s textem „VELESELÉ VÁNOCE“ a obrázkem dárku.
 
 ## Obsah
 
